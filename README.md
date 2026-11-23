@@ -1,33 +1,30 @@
 # Pomodoro Timer
 
-## Overview
+A desktop timer for the [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique), built with Tkinter, with sound cues from pygame.
 
-The **Pomodoro Timer** is a productivity tool that uses the Pomodoro Technique to help manage time and improve focus. The Pomodoro Technique involves working for a set period (usually 25 minutes) and then taking a short break. After a few cycles, a longer break is taken. This project is built using Python's `tkinter` library for the GUI and `pygame` for playing sound notifications.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-informational) ![pygame](https://img.shields.io/badge/Audio-pygame-informational)
+
+<img src="tomato.png" alt="Tomato timer" width="120">
 
 ## Features
 
-- **Work and Break Cycles**: Work for 25 minutes followed by a short break (5 minutes) and a long break (30 minutes) after 8 cycles.
-- **Sound Notifications**: Plays sound notifications at the start of work, short breaks, and long breaks.
-- **Visual Timer**: Displays a visual countdown timer with a tomato-themed UI.
-- **Checkmarks**: Shows checkmarks to represent completed cycles.
+- Alternates 25-minute work sessions with 5-minute short breaks, and ends the cycle with a 30-minute long break.
+- A countdown drawn on a tomato image, with the label changing between *Work* and *Break*.
+- A different sound for work, short breaks and the long break.
+- The window jumps to the front at the start of each short break so you don't miss it.
+- A checkmark for every completed work session, and a Reset button to start over.
 
+## Run it
 
+```bash
+git clone https://github.com/Amin-nekouei/PomodoroTimer.git
+cd PomodoroTimer
+pip install -r requirements.txt
+python main.py
+```
 
-## Usage
+The durations are constants at the top of `main.py` (`WORK_MIN`, `SHORT_BREAK_MIN`, `LONG_BREAK_MIN`) if you want different timings.
 
-2. **Controls**:
-    - **Start Button**: Starts the work or break timer based on the current cycle.
-    - **Reset Button**: Resets the timer and the repetition counter.
+## Author
 
-3. **Sound Notifications**:
-    - Ensure your speakers are on to hear the sound notifications for work periods, short breaks, and long breaks.
-
-## Code Explanation
-
-- **Constants**: Define colors, font names, and time intervals used in the application.
-- **Functions**:
-  - `play_sound(sound_file)`: Plays the specified sound file.
-  - `start()`: Starts the timer and manages work/break cycles.
-  - `reset()`: Resets the timer and repetition counter.
-  - `count_down(second)`: Handles the countdown logic and updates the UI.
-- **UI Setup**: Configures the Tkinter window and its elements, including labels, buttons, and the canvas for the timer display.
+**Amin Nekouei** · [LinkedIn](https://www.linkedin.com/in/amin-nekouei) · [GitHub](https://github.com/Amin-nekouei)

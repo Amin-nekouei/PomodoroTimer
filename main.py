@@ -45,15 +45,15 @@ def start():
     if rep == 8:
         count_down(long_rest)  # Long break after 8 cycles
         timer_lable.config(text="Break", fg=YELLOW)  # Update label for long break
-        play_sound("Enjoy your long break 1.wav")  # Play long break sound
+        play_sound("long_break.wav")  # Play long break sound
     elif rep % 2 != 0 and rep < 8:
         count_down(work)  # Work period
         timer_lable.config(text="Work", fg=RED)  # Update label for work
-        play_sound("Its time to work 1.wav")  # Play work sound
+        play_sound("work.wav")  # Play work sound
     elif rep % 2 == 0 and rep < 8:
         count_down(short_rest)  # Short break period
         timer_lable.config(text="Break", fg=PINK)  # Update label for short break
-        play_sound("Take a short break 1.wav")  # Play short break sound
+        play_sound("short_break.wav")  # Play short break sound
         screen.wm_deiconify()  # Ensure the window is visible
         screen.attributes('-topmost', 1)  # Bring the window to the front
 
